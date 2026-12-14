@@ -3,7 +3,7 @@ import PageContainer from "../components/pageContainer";
 import PostFeed from "../components/postFeed"
 import useGetAllPosts from "../hooks/useGetAllPosts";
 
-export default function Profile()
+export default function Community()
 {  
     const { posts, error } = useGetAllPosts("CommunityPage");
     return(

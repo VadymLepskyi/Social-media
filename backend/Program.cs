@@ -38,7 +38,7 @@ builder.Services.AddDbContext<AppDbContext>(options =>
 builder.Services.AddAuthentication("Bearer")
     .AddJwtBearer("Bearer", options =>
     {
-        options.Authority = "http://localhost:8080/realms/Padel Connect";
+        options.Authority = "http://localhost:8080/realms/Tennis App";
         options.Audience = "account";
         options.RequireHttpsMetadata = false;
     });

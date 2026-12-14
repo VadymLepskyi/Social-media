@@ -10,7 +10,7 @@ export default function Profile()
     const {userId}=useParams<{ userId: string }>();
     const { post, error } = usePost(userId);
     return(
-        <PageContainer title="Padel News">
+        <PageContainer title="Profile">
                 <ProfileInfo userId={userId}/>
                 <CreateNewPost page="ProfilePage"/>
                 <PostFeed post={post||[]} error={error} ></PostFeed>

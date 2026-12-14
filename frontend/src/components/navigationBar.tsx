@@ -11,7 +11,7 @@ export default function Navigationar()
     localStorage.removeItem("accessToken");
     localStorage.removeItem("refreshToken");
 
-    const keycloakBase = "http://localhost:8080/realms/Padel Connect/protocol/openid-connect/logout";
+    const keycloakBase = "http://localhost:8080/realms/Tennis App/protocol/openid-connect/logout";
     const redirectUri = encodeURIComponent("http://localhost:3000/");
     const clientId = "myclient";
     window.location.href = 
@@ -29,7 +29,7 @@ export default function Navigationar()
                         alt="Padel Ball" 
                         onClick={()=>navigate("/")}
                     />
-                    <span className="text-4xl text-white "> Padel Connect </span>
+                    <span className="text-4xl text-white "> Tennis App </span>
                 </div>
    
                 <div className="flex space-x-4">
